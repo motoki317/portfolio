@@ -17,7 +17,7 @@ prev:
 
 ![traQ](https://user-images.githubusercontent.com/49056869/115141831-5a376980-a079-11eb-93c1-7016bc2097d0.png)
 
-- [NASTrend](http://nastrend.morning-chun-friends.trap.show/)
+- NASTrend
   - traP 2020年夏ハッカソンで作った「すごい熱いSNS」。スレッドごとにリアルタイムの会話ができる。 
   - サーバーサイド（Go）を担当。
 
