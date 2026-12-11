@@ -1,27 +1,14 @@
-# portfolio
+# toki’s portfolio
 
-Static portfolio site using VuePress
+A VitePress site with two pages: [About Me](docs/index.md) and [My Works](docs/works.md).
 
-### Setup
+## Quick start
 
-Install dependencies
-
-```shell script
-yarn install
+```sh
+corepack yarn install --immutable
+corepack yarn dev
 ```
 
-### Development
+Use Node.js 24 with Corepack. Open the local URL printed by VitePress (usually `http://localhost:5173/`). Edit either page to see your changes.
 
-To `https://0.0.0.0:8080`
-
-```shell script
-yarn dev
-```
-
-### Build
-
-To `docs/.vuepress/dist`
-
-```shell script
-yarn build
-```
+Stop the dev server with Ctrl+C. Run `corepack yarn build` to write the static site to `docs/.vitepress/dist/`.
