@@ -54,7 +54,7 @@ prev:
   - Seleniumとheadless-chromeを使って無理やりSkywayに流し込む、かなりな力技実装をしている。
 - [titech-cpp/c-compiler](https://github.com/titech-cpp/c-compiler)
   - 大学の演習「プログラミング創造演習」で、Cコンパイラを途中まで作った。[簡単なプログラム](https://github.com/titech-cpp/c-compiler/blob/39a1294527f1f260e02ca0b39e4fa12a7253d4b9/compiler/test/sudoku_solver.c) ならコンパイルできる。
-- [list-interpreter](https://github.com/motoki317/lisp-interpreter)
+- [lisp-interpreter](https://github.com/motoki317/lisp-interpreter)
   - 大学の授業に影響されて、GoでSchemeのinterpreterのようなものを作った。
 - [portfolio](https://github.com/motoki317/portfolio)
   - これ。Vuepressを使って簡単に生やした。
