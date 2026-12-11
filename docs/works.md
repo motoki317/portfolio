@@ -6,6 +6,8 @@ prev:
 
 # My Works
 
+<article lang="ja">
+
 ## Team Projects
 
 - [traQ](https://github.com/traPtitech/traQ)
@@ -78,3 +80,5 @@ prev:
 - [ISUCON13](https://isucon.net/archives/57801192.html) (2023): 2位, 学生1位
 - [ISUCON14](https://isucon.net/archives/58818382.html) (2024): 38位
 - [技育展2023](https://talent.supporterz.jp/geekten/2023/) ([Slide](https://docs.google.com/presentation/d/1yT5eRL5MlHdntEvaViytcA9luwsCvG79p68yMV0JgE4/edit?usp=sharing)): 決勝, ファイナリスト(上位12位), GMOインターネットグループ賞
+
+</article>
