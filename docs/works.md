@@ -59,7 +59,7 @@ prev:
 - [lisp-interpreter](https://github.com/motoki317/lisp-interpreter)
   - 大学の授業に影響されて、GoでSchemeのinterpreterのようなものを作った。
 - [portfolio](https://github.com/motoki317/portfolio)
-  - これ。Vuepressを使って簡単に生やした。
+  - これ。VitePressを使って簡単に生やした。
 - [manifest](https://github.com/motoki317/manifest)
   - k8s-at-home的な何か。
   - 個人で利用するOSSサービスの運用に利用。
