@@ -11,7 +11,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:
-          node-version: 24
+          node-version: 26
       - run: corepack yarn install --immutable
       - run: corepack yarn build
       - run: node --test
